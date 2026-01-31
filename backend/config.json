@@ -1,0 +1,32 @@
+{
+    "detection": {
+        "model_path": "yolov8n.pt",
+        "iou_threshold": 0.4,
+        "confidence_threshold": 0.3,
+        "classes_of_interest": [
+            2,
+            3,
+            5,
+            7
+        ]
+    },
+    "occupancy": {
+        "persistence_frames": 3,
+        "clear_frames": 5,
+        "persistence_seconds": 1.5
+    },
+    "snapshot_mode": {
+        "enabled": true,
+        "input_path": "api/parking.jpg",
+        "poll_interval_seconds": 1.0,
+        "motion_threshold_pixels": 20.0
+    },
+    "privacy": {
+        "blur_plates": true,
+        "blur_faces": true
+    },
+    "paths": {
+        "zones_file": "api/parking_zones.json",
+        "output_debug_file": "api/debug_phase1.jpg"
+    }
+}
